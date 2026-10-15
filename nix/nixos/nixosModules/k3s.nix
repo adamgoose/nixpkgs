@@ -17,7 +17,7 @@
     ];
   };
 
-  networking.firewall.allowedTCPPorts = [80 443 21064 32400 49199 51826 38813];
+  networking.firewall.allowedTCPPorts = [80 443 21064 32400 49199 51826 38813 30917 8180];
   networking.firewall.allowedUDPPorts = [53 7777 50222];
   networking.firewall.interfaces.cni0.allowedTCPPortRanges = [
     {

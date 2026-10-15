@@ -3,6 +3,12 @@
   services.tailscale = {
     enable = true;
     package = unstable.tailscale;
+    serve.services.teslamate.endpoints = {
+      "tcp:443" = "http://127.0.0.1:4000";
+    };
+    serve.services.teslamate-grafana.endpoints = {
+      "tcp:443" = "http://127.0.0.1:3000";
+    };
   };
 
   # Configure DNS

@@ -27,6 +27,8 @@
     starship-jj.url = "gitlab:lanastara_foss/starship-jj/0.5.1";
     teslamate.url = "github:teslamate-org/teslamate/v2.2.0";
     teslamate.inputs.devenv-root.follows = "nixpkgs";
+
+    rex.url = "https://pkgs.superlogical.com/rex/nix/snapshot.tar.gz";
   };
 
   outputs = {std, ...} @ inputs:

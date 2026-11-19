@@ -43,6 +43,7 @@ in {
       aws
       cli
       k8s
+      rex
       charm
       helix
       wezterm

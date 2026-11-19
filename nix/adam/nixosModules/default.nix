@@ -2,6 +2,7 @@
   inputs,
   cell,
 }: let
+  inherit (inputs) rex;
   inherit (inputs.cells) home-manager;
 in {
   default = {
@@ -57,6 +58,7 @@ in {
 
   home = modules:
     home-manager.nixosModules.mkNixOSModule ([
+        rex.homeManagerModules.default
         cell.homeModules.default
       ]
       ++ modules);

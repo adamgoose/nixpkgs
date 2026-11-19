@@ -2,7 +2,7 @@
   inputs,
   cell,
 }: let
-  inherit (inputs) nixos darwin home-manager wsl teslamate;
+  inherit (inputs) nixos darwin home-manager wsl teslamate rex;
 
   l = inputs.nixpkgs.lib // builtins;
 in {
@@ -23,6 +23,7 @@ in {
           wsl.nixosModules.wsl
           teslamate.nixosModules.default
           home-manager.nixosModules.home-manager
+          rex.nixosModules.default
           (cell.nixosModules.home homeModules)
           cell.nixosModules.default
           {system.stateVersion = stateVersion;}
@@ -51,6 +52,7 @@ in {
               home-manager.packages.home-manager
             ];
           }
+          rex.homeManagerModules.default
           cell.homeModules.default
         ]
         ++ homeModules;

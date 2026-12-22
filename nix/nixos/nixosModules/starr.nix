@@ -25,4 +25,7 @@
 
   # Jellyfin hardware transcoding
   hardware.graphics.enable = true;
+
+  # Jellyfin needs system fonts for subtitle rendering
+  fonts.enableDefaultPackages = true;
 }

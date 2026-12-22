@@ -15,9 +15,6 @@
     home-manager.url = "github:nix-community/home-manager/release-26.05";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
 
-    wsl.url = "github:nix-community/nixos-wsl/2405.5.4";
-    wsl.inputs.nixpkgs.follows = "nixpkgs";
-
     nix-openclaw.url = "github:bobberb/nix-openclaw/fix/copy-plugin-manifests";
 
     # zjstatus.url = "github:dj95/zjstatus/v0.20.2";

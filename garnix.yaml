@@ -1,6 +1,4 @@
 builds:
-  exclude:
-    - 'nixosConfigurations.roxie'
   include:
     - 'nixosConfigurations.*'
     - 'homeConfigurations.*'

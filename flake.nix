@@ -15,8 +15,6 @@
     home-manager.url = "github:nix-community/home-manager/release-26.05";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
 
-    darwin.url = "github:lnl7/nix-darwin/nix-darwin-26.05";
-    darwin.inputs.nixpkgs.follows = "nixpkgs";
     wsl.url = "github:nix-community/nixos-wsl/2405.5.4";
     wsl.inputs.nixpkgs.follows = "nixpkgs";
 
@@ -45,8 +43,6 @@
         (functions "hardwareProfiles")
         (functions "nixosModules")
         (functions "nixosConfigurations")
-        (functions "darwinModules")
-        (functions "darwinConfigurations")
 
         (pkgs "nixpkgs")
       ];
@@ -66,12 +62,6 @@
         (std.harvest (inputs.self) [
           ["adam" "homeConfigurations"]
         ]).aarch64-darwin;
-
-      darwinConfigurations =
-        (std.harvest (inputs.self) [
-          ["adam" "darwinConfigurations"]
-        ])
-        .aarch64-darwin;
 
       nixosConfigurations =
         (std.harvest (inputs.self) [

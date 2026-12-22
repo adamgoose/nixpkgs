@@ -10,6 +10,4 @@
       "$HOME/.local/bin"
     ];
   };
-
-  thma = import ./thma.nix;
 }

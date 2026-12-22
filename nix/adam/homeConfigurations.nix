@@ -10,7 +10,6 @@ in {
     homeModules = with homeModules; [
       cli
       helix
-      radicle
       sops-bin
       (themes.homeModules.rose-pine {flavor = "moon";})
     ];

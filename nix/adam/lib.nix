@@ -2,7 +2,7 @@
   inputs,
   cell,
 }: let
-  inherit (inputs) nixos darwin home-manager wsl teslamate rex;
+  inherit (inputs) nixos home-manager teslamate rex;
 
   l = inputs.nixpkgs.lib // builtins;
 in {
@@ -20,7 +20,6 @@ in {
       pkgs = cell.nixpkgs.default;
       modules =
         [
-          wsl.nixosModules.wsl
           teslamate.nixosModules.default
           home-manager.nixosModules.home-manager
           rex.nixosModules.default
@@ -58,30 +57,6 @@ in {
         ++ homeModules;
       extraSpecialArgs = {
         inherit inputs;
-        unstable = cell.nixpkgs.unstable;
-      };
-    };
-
-  mkDarwinSystem = {
-    username,
-    system ? "aarch64-darwin",
-    darwinModules ? [],
-    homeModules ? [],
-  }:
-    darwin.lib.darwinSystem {
-      inherit system;
-
-      pkgs = cell.nixpkgs.default;
-      modules =
-        [
-          home-manager.darwinModules.home-manager
-          (cell.darwinModules.home homeModules)
-          cell.darwinModules.default
-        ]
-        ++ darwinModules;
-
-      specialArgs = {
-        inherit inputs username;
         unstable = cell.nixpkgs.unstable;
       };
     };

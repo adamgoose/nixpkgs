@@ -15,8 +15,6 @@
     home-manager.url = "github:nix-community/home-manager/release-26.05";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
 
-    nix-openclaw.url = "github:bobberb/nix-openclaw/fix/copy-plugin-manifests";
-
     # zjstatus.url = "github:dj95/zjstatus/v0.20.2";
     helix.url = "github:helix-editor/helix";
     starship-jj.url = "gitlab:lanastara_foss/starship-jj/0.5.1";
